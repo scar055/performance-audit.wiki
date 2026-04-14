@@ -6,6 +6,8 @@
 
 als we de page speed test vergelijken met de lighthouse test die ik heb gedaan zie je dat bij mobiel het slechter is dan bij mij. het gaat van een score van 67 naar 51 zoals je boven ziet is het grootste probleem het laden van de site op mobiel. Het enige wat beter op deze test is gegaan is de layout shift die is van 0.005 naar 0 gegaan.
 
+volgens de core vitals assessment heeft de website wel de test gehaald voor mobiel
+
 # desktop page speed test
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/f36fcff2-6de1-4f15-82e2-d92b04007ba6" />
@@ -13,3 +15,5 @@ als we de page speed test vergelijken met de lighthouse test die ik heb gedaan z
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/3c33bc61-cb71-499f-a0c4-b142cb499797" />
 
 voor desktop is het precies het zelfde zoals de light house test
+
+volgens de core vitals assessment heeft de website wel de test gehaald voor desktop
