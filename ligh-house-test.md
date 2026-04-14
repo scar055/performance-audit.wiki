@@ -6,5 +6,10 @@
 
 volgens de lighthouse test is het main probleem van de performance hoe snel de content laad en hoe lang het duurt onder staan manieren van lighthouse zelf.
 
+wat goed gaat is hoe snel de website snel genoeg reageerd als de gebruiker met iets interact en als de pagina inlaad er weinig layout shift is.
+
+
+onder zie je een lijst van oplossingen die lighthouse meegeeft om de gefaalde audits op te kunnen lossen.
+
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/75880e43-f276-4d36-97d0-1f4333a8d2fa" />
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/08627b0b-7e36-4655-8f95-fa716bfee766" />
