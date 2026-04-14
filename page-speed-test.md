@@ -10,4 +10,4 @@ als we de page speed test vergelijken met de lighthouse test die ik heb gedaan z
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/f36fcff2-6de1-4f15-82e2-d92b04007ba6" />
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/44e7c7e7-5e45-46da-9bc7-5c16ff0f5730" />
 
-voor desktop is het precies het zelfde
+voor desktop is het precies het zelfde zoals de light house test
